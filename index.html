@@ -267,9 +267,9 @@ function lees(tekst){
      while(t<vorige)t+=1440;stop[key]=vorige=t}
     if((k<r.stops.length-1&&stop.v==null)||(k>0&&stop.a==null&&stop.v==null))return fouten.push(`${waar}, ${stop.station}: "vertrek" of "aankomst" ontbreekt.`);
     stops.push(stop)}
-   const sleutel=stops[0].station+'|'+stops.at(-1).station;
+   const sleutel=stops[0].station+'|'+stops[stops.length-1].station;
    const soort=String(r.soort||l.soort||'trein').toLowerCase();
-   if(!Object.hasOwn(S,soort))return fouten.push(`${waar}: "soort" moet trein, tram, bus of boot zijn.`);
+   if(!Object.prototype.hasOwnProperty.call(S,soort))return fouten.push(`${waar}: "soort" moet trein, tram, bus of boot zijn.`);
    const dagen=dagenlijst(r.dagen||l.dagen);
    if(!dagen)return fouten.push(`${waar}: "dagen" schrijf je als "ma-za", "zo" of "di,do,za".`);
    (groep[sleutel]??=[]).push({naam:r.naam,soort,dagen,stops})});
@@ -279,6 +279,26 @@ function lees(tekst){
 }
 let tekst=basis;try{const s=localStorage.getItem('spoorjson');if(s&&!lees(s).fouten.length)tekst=s}catch(e){}
 let data=lees(tekst),tab='Reis plannen',keus={van:'Zandvoort Bad',naar:'Dordrecht',na:'07:00',over:5,dag:D[(new Date().getDay()+6)%7]};
+async function laadDienstregeling(){
+ try{
+  const reactie=await fetch('dienstregeling.json',{cache:'no-store'});
+  if(!reactie.ok)throw new Error('HTTP '+reactie.status);
+  const externeTekst=await reactie.text();
+  const externe=lees(externeTekst);
+  if(externe.fouten.length)throw new Error(externe.fouten.join('\n'));
+  let opgeslagen=null;
+  try{opgeslagen=localStorage.getItem('spoorjson')}catch(e){}
+  if(!opgeslagen){
+   tekst=externeTekst;
+   data=externe;
+   teken();
+  }
+ }catch(e){
+  if(!data.lijnen.length){
+   uit.innerHTML=`<div class="vel fout"><h2>De dienstregeling kon niet worden geladen</h2><p>${esc(e.message)}</p></div>`;
+  }
+ }
+}
 function verbindingen(dag){
  const c=[],st=new Set();
  data.lijnen.forEach(l=>l.blokken.forEach(b=>b.treinen.forEach(tr=>{tr.stops.forEach(s=>st.add(s.station));
@@ -360,4 +380,5 @@ const tabs={'Reis plannen':plan,'Dienstregeling':boekje};
 function teken(){$('nav').innerHTML=Object.keys(tabs).map(n=>`<button aria-pressed="${n==tab}">${n}</button>`).join('');tabs[tab]()}
 $('nav').onclick=e=>{if(e.target.tagName=='BUTTON'){tab=e.target.textContent;teken()}};
 teken();
+laadDienstregeling();
 </script></body></html>
