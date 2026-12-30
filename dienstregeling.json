@@ -14,50 +14,43 @@
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "04.57",
-              "verzoek": true
+              "vertrek": "04.58",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "05.01",
-              "verzoek": true
+              "vertrek": "05.03",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Achterweg",
               "vertrek": "05.06",
-              "verzoek": true
-            },
-            {
-              "station": "Barendrecht",
-              "vertrek": "05.10",
-              "verzoek": true
-            },
-            {
-              "station": "Middeldijk",
-              "aankomst": "05.13",
-              "vertrek": "05.14",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Achterzeedijk",
-              "vertrek": "05.16",
-              "verzoek": true
+              "vertrek": "05.13",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Blaakschedijk",
-              "aankomst": "05.17",
-              "vertrek": "05.18",
-              "verzoek": true
+              "vertrek": "05.18"
             },
             {
               "station": "Reedijk",
               "vertrek": "05.21",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
               "vertrek": "05.24",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
@@ -66,27 +59,22 @@
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "05.38",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "05.46"
+              "vertrek": "05.38"
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "05.50"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "05.52"
+              "vertrek": "05.46"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "05.56"
+              "vertrek": "05.52"
             },
             {
               "station": "Numansdorp",
+              "vertrek": "05.56"
+            },
+            {
+              "station": "Numansdorp-Haven",
               "aankomst": "06.00"
             }
           ]
@@ -98,86 +86,86 @@
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "06.55"
+              "vertrek": "06.50"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "07.02"
+              "vertrek": "06.58"
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "07.06"
+              "vertrek": "07.03"
             },
             {
               "station": "Achterweg",
-              "vertrek": "07.10",
-              "verzoek": true
+              "vertrek": "07.07",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
-              "vertrek": "07.13"
+              "vertrek": "07.12"
             },
             {
               "station": "Middeldijk",
-              "aankomst": "07.16",
-              "vertrek": "07.17"
+              "vertrek": "07.16"
             },
             {
               "station": "Achterzeedijk",
-              "vertrek": "07.21",
-              "verzoek": true
+              "vertrek": "07.20",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Blaakschedijk",
-              "aankomst": "07.25",
-              "vertrek": "07.26"
+              "aankomst": "07.23",
+              "vertrek": "07.24"
             },
             {
               "station": "Reedijk",
-              "vertrek": "07.30",
-              "verzoek": true
+              "vertrek": "07.28",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
-              "vertrek": "07.34",
-              "verzoek": true
+              "vertrek": "07.31",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "aankomst": "07.37",
-              "vertrek": "07.39"
+              "aankomst": "07.35",
+              "vertrek": "07.37"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "07.46",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "07.54"
+              "vertrek": "07.44",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "07.58"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "08.00"
+              "vertrek": "07.52"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "08.04"
+              "vertrek": "07.58"
             },
             {
               "station": "Numansdorp",
-              "aankomst": "08.08"
+              "vertrek": "08.02"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "08.07"
             }
           ]
         },
         {
           "naam": "Rit 101",
           "soort": "tram",
-          "dagen": "ma-za",
+          "dagen": "dagelijks",
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
@@ -190,17 +178,14 @@
             {
               "station": "Dordtsche Straatweg",
               "vertrek": "08.32",
-              "verzoek": true
-            },
-            {
-              "station": "Achterweg",
-              "vertrek": "08.35",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
               "vertrek": "08.39",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Middeldijk",
@@ -208,127 +193,44 @@
               "vertrek": "08.43"
             },
             {
-              "station": "Achterzeedijk",
-              "vertrek": "08.47",
-              "verzoek": true
-            },
-            {
               "station": "Blaakschedijk",
-              "aankomst": "08.50",
-              "vertrek": "08.51"
+              "aankomst": "08.51",
+              "vertrek": "08.52"
             },
             {
               "station": "Reedijk",
               "vertrek": "08.56",
-              "verzoek": true
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
-              "vertrek": "09.00"
+              "vertrek": "08.59",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "09.03"
+              "aankomst": "09.03",
+              "vertrek": "09.05"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "09.10",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "09.18"
-            },
-            {
-              "station": "Middelsluis",
-              "vertrek": "09.28"
-            },
-            {
-              "station": "Numansdorp",
-              "aankomst": "09.33"
-            }
-          ]
-        },
-        {
-          "naam": "Rit 5 A",
-          "soort": "tram",
-          "dagen": "zo",
-          "stops": [
-            {
-              "station": "Rotterdam (Rosestraat)",
-              "vertrek": "09.40"
-            },
-            {
-              "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "09.47"
-            },
-            {
-              "station": "Dordtsche Straatweg",
-              "vertrek": "09.52"
-            },
-            {
-              "station": "Achterweg",
-              "vertrek": "09.55",
-              "verzoek": true
-            },
-            {
-              "station": "Barendrecht",
-              "vertrek": "09.58"
-            },
-            {
-              "station": "Middeldijk",
-              "aankomst": "10.01",
-              "vertrek": "10.02"
-            },
-            {
-              "station": "Achterzeedijk",
-              "vertrek": "10.06",
-              "verzoek": true
-            },
-            {
-              "station": "Blaakschedijk",
-              "aankomst": "10.10",
-              "vertrek": "10.11"
-            },
-            {
-              "station": "Reedijk",
-              "vertrek": "10.15",
-              "verzoek": true
-            },
-            {
-              "station": "Westdijk",
-              "vertrek": "10.19",
-              "verzoek": true
-            },
-            {
-              "station": "Krooswijk",
-              "aankomst": "10.22",
-              "vertrek": "10.26"
-            },
-            {
-              "station": "Blauwesteenweg",
-              "vertrek": "10.33",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "10.40"
+              "vertrek": "09.12",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "10.44"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "10.46"
-            },
-            {
-              "station": "Middelsluis",
-              "vertrek": "10.50"
+              "vertrek": "09.20"
             },
             {
               "station": "Numansdorp",
-              "aankomst": "10.55"
+              "vertrek": "09.30"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "09.35"
             }
           ]
         },
@@ -339,77 +241,159 @@
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "10.30"
+              "vertrek": "09.40"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "10.38"
+              "vertrek": "09.48"
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "10.42"
+              "vertrek": "09.53"
             },
             {
               "station": "Achterweg",
-              "vertrek": "10.46",
-              "verzoek": true
+              "vertrek": "09.57",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
-              "vertrek": "10.49"
+              "vertrek": "10.01"
             },
             {
               "station": "Middeldijk",
-              "aankomst": "10.52",
-              "vertrek": "10.53"
+              "aankomst": "10.05",
+              "vertrek": "10.06"
             },
             {
               "station": "Achterzeedijk",
-              "vertrek": "10.57",
-              "verzoek": true
+              "vertrek": "10.10",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Blaakschedijk",
-              "aankomst": "11.00",
-              "vertrek": "11.01"
+              "aankomst": "10.15",
+              "vertrek": "10.16"
             },
             {
               "station": "Reedijk",
-              "vertrek": "11.06",
-              "verzoek": true
+              "vertrek": "10.20",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
-              "vertrek": "11.12"
+              "vertrek": "10.24",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "11.16"
+              "aankomst": "10.28",
+              "vertrek": "10.33"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "11.23",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "11.31"
+              "vertrek": "10.40",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "11.35"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "11.37"
+              "vertrek": "10.48"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "11.42"
+              "vertrek": "10.54"
             },
             {
               "station": "Numansdorp",
-              "aankomst": "11.47"
+              "vertrek": "10.58"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "11.03"
+            }
+          ]
+        },
+        {
+          "naam": "Rit 5 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "vertrek": "09.45"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "09.53"
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "09.57"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "10.01",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "10.05"
+            },
+            {
+              "station": "Middeldijk",
+              "vertrek": "10.09"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "10.14",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Blaakschedijk",
+              "aankomst": "10.19",
+              "vertrek": "10.20"
+            },
+            {
+              "station": "Reedijk",
+              "vertrek": "10.26"
+            },
+            {
+              "station": "Westdijk",
+              "vertrek": "10.29",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Krooswijk",
+              "aankomst": "10.32",
+              "vertrek": "10.35"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "10.42"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "10.50"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "10.57"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "11.01"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "11.06"
             }
           ]
         },
@@ -420,323 +404,287 @@
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "13.25"
+              "vertrek": "13.20"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "13.33"
+              "vertrek": "13.28"
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "13.37"
+              "vertrek": "13.32"
             },
             {
               "station": "Achterweg",
-              "vertrek": "13.41",
-              "verzoek": true
+              "vertrek": "13.35",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
-              "vertrek": "13.44"
+              "vertrek": "13.39"
             },
             {
               "station": "Middeldijk",
-              "aankomst": "13.48",
-              "vertrek": "13.49"
+              "aankomst": "13.43",
+              "vertrek": "13.44"
             },
             {
               "station": "Achterzeedijk",
-              "vertrek": "13.54",
-              "verzoek": true
+              "vertrek": "13.48",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Blaakschedijk",
-              "aankomst": "13.58",
-              "vertrek": "13.59"
+              "aankomst": "13.52",
+              "vertrek": "13.53"
             },
             {
               "station": "Reedijk",
-              "vertrek": "14.04",
-              "verzoek": true
+              "vertrek": "13.57",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
-              "vertrek": "14.07",
-              "verzoek": true
+              "vertrek": "14.01",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "aankomst": "14.10",
-              "vertrek": "14.15"
+              "aankomst": "14.05",
+              "vertrek": "14.10"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "14.22",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "14.30"
+              "vertrek": "14.17"
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "14.34"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "14.36"
+              "vertrek": "14.25"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "14.40"
+              "vertrek": "14.32"
             },
             {
               "station": "Numansdorp",
-              "aankomst": "14.45"
+              "vertrek": "14.37"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "14.42"
             }
           ]
         },
         {
           "naam": "Rit 205 A",
           "soort": "tram",
-          "dagen": "ma-za",
+          "dagen": "dagelijks",
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "16.15"
+              "vertrek": "16.20"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "16.22"
-            },
-            {
-              "station": "Dordtsche Straatweg",
-              "vertrek": "16.26"
+              "vertrek": "16.28"
             },
             {
               "station": "Achterweg",
-              "vertrek": "16.30",
-              "verzoek": true
+              "vertrek": "16.34",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
-              "vertrek": "16.33"
+              "vertrek": "16.39"
             },
             {
               "station": "Middeldijk",
-              "aankomst": "16.36",
-              "vertrek": "16.37"
-            },
-            {
-              "station": "Achterzeedijk",
-              "vertrek": "16.41",
-              "verzoek": true
+              "aankomst": "16.42",
+              "vertrek": "16.43"
             },
             {
               "station": "Blaakschedijk",
-              "aankomst": "16.45",
-              "vertrek": "16.46"
+              "aankomst": "16.52",
+              "vertrek": "16.53"
             },
             {
               "station": "Reedijk",
-              "vertrek": "16.51",
-              "verzoek": true
+              "vertrek": "16.56",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Westdijk",
-              "vertrek": "16.56"
+              "vertrek": "17.00",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "17.00"
-            },
-            {
-              "station": "Blauwesteenweg",
-              "vertrek": "17.08",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "17.15"
+              "aankomst": "17.03",
+              "vertrek": "17.05"
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "17.19"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "17.21"
+              "vertrek": "17.20"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "17.25"
+              "vertrek": "17.26"
             },
             {
               "station": "Numansdorp",
-              "aankomst": "17.30"
+              "vertrek": "17.30"
+            },
+            {
+              "station": "Numansdorp-Haven",
+              "aankomst": "17.35"
             }
           ]
         },
         {
           "naam": "Rit 105",
           "soort": "tram",
-          "dagen": "zo",
+          "dagen": "dagelijks",
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "18.00"
+              "vertrek": "17.50"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "18.08"
+              "vertrek": "17.58"
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "18.12",
-              "verzoek": true
-            },
-            {
-              "station": "Achterweg",
-              "vertrek": "18.17",
-              "verzoek": true
-            },
-            {
-              "station": "Barendrecht",
-              "vertrek": "18.22"
+              "vertrek": "18.03",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Middeldijk",
-              "vertrek": "18.23"
-            },
-            {
-              "station": "Achterzeedijk",
-              "vertrek": "18.31"
+              "aankomst": "18.12",
+              "vertrek": "18.13"
             },
             {
               "station": "Blaakschedijk",
-              "vertrek": "18.32"
-            },
-            {
-              "station": "Reedijk",
-              "vertrek": "18.37",
-              "verzoek": true
+              "aankomst": "18.21",
+              "vertrek": "18.22"
             },
             {
               "station": "Westdijk",
-              "vertrek": "18.42"
+              "vertrek": "18.28",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "18.45"
+              "aankomst": "18.32",
+              "vertrek": "18.35"
             },
             {
-              "station": "Blauwesteenweg",
-              "vertrek": "18.52",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "19.00"
-            },
-            {
-              "station": "Middelsluis",
-              "vertrek": "19.10"
+              "station": "Klaaswaal",
+              "vertrek": "18.50"
             },
             {
               "station": "Numansdorp",
-              "vertrek": "19.15"
+              "vertrek": "19.01"
             },
             {
               "station": "Numansdorp-Haven",
-              "aankomst": "19.35"
+              "aankomst": "19.06"
             }
           ]
         },
         {
           "naam": "Rit 11 A",
           "soort": "tram",
-          "dagen": "ma-za",
+          "dagen": "zo",
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
-              "vertrek": "18.55"
+              "vertrek": "18.56"
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "19.03"
+              "vertrek": "19.04"
             },
             {
               "station": "Dordtsche Straatweg",
-              "vertrek": "19.07"
+              "vertrek": "19.08"
             },
             {
               "station": "Achterweg",
-              "vertrek": "19.14"
+              "vertrek": "19.12",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Barendrecht",
-              "vertrek": "19.17"
+              "vertrek": "19.16"
             },
             {
               "station": "Middeldijk",
-              "vertrek": "19.18"
+              "aankomst": "19.19",
+              "vertrek": "19.20"
             },
             {
               "station": "Achterzeedijk",
-              "vertrek": "19.25"
+              "vertrek": "19.25",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Blaakschedijk",
-              "vertrek": "19.27"
+              "aankomst": "19.30",
+              "vertrek": "19.31"
             },
             {
               "station": "Reedijk",
-              "vertrek": "19.32",
-              "verzoek": true
+              "vertrek": "19.37"
             },
             {
               "station": "Westdijk",
-              "vertrek": "19.38"
+              "vertrek": "19.40",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "19.41"
+              "aankomst": "19.43",
+              "vertrek": "19.46"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "19.48",
-              "verzoek": true
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "19.56"
+              "vertrek": "19.53"
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "19.59"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
               "vertrek": "20.01"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "20.05"
+              "vertrek": "20.08"
             },
             {
               "station": "Numansdorp",
-              "vertrek": "20.10"
+              "vertrek": "20.12"
             },
             {
               "station": "Numansdorp-Haven",
-              "aankomst": "20.25"
+              "aankomst": "20.17"
             }
           ]
         },
         {
           "naam": "Rit 13",
           "soort": "tram",
-          "dagen": "dagelijks",
+          "dagen": "di,do,za",
           "stops": [
             {
               "station": "Rotterdam (Rosestraat)",
@@ -744,509 +692,1982 @@
             },
             {
               "station": "Hillesluis (Beijerlandschelaan)",
-              "vertrek": "20.58"
+              "vertrek": "20.59"
             },
             {
               "station": "Dordtsche Straatweg",
               "vertrek": "21.03"
             },
             {
-              "station": "Achterweg",
-              "vertrek": "21.10"
-            },
-            {
               "station": "Barendrecht",
-              "vertrek": "21.14"
+              "vertrek": "21.11"
             },
             {
               "station": "Middeldijk",
+              "aankomst": "21.14",
               "vertrek": "21.15"
             },
             {
-              "station": "Achterzeedijk",
-              "vertrek": "21.24"
-            },
-            {
               "station": "Blaakschedijk",
-              "vertrek": "21.25"
+              "aankomst": "21.26",
+              "vertrek": "21.27"
             },
             {
               "station": "Reedijk",
-              "vertrek": "21.31",
-              "verzoek": true
+              "vertrek": "21.33"
             },
             {
               "station": "Westdijk",
-              "vertrek": "21.37"
+              "vertrek": "21.36",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
               "station": "Krooswijk",
-              "vertrek": "21.42"
+              "aankomst": "21.39",
+              "vertrek": "21.43"
             },
             {
               "station": "Blauwesteenweg",
-              "vertrek": "21.58"
-            },
-            {
-              "station": "Greupmolen",
-              "vertrek": "22.03"
+              "vertrek": "21.51"
             },
             {
               "station": "Klaaswaal",
-              "vertrek": "22.05"
-            },
-            {
-              "station": "Middelsluis (Hooiterrein)",
-              "vertrek": "22.10"
+              "vertrek": "22.00"
             },
             {
               "station": "Middelsluis",
-              "vertrek": "22.15"
+              "vertrek": "22.08"
             },
             {
               "station": "Numansdorp",
-              "vertrek": "22.22",
-              "verzoek": true
+              "vertrek": "22.13"
             },
             {
               "station": "Numansdorp-Haven",
-              "aankomst": "22.30"
+              "aankomst": "22.18"
             }
           ]
         }
       ]
     },
     {
-      "naam": "Tabel 3: Krooswijk – Goudswaard (RTM)",
+      "naam": "Tabel 1: Numansdorp-Haven – Rotterdam (RTM)",
       "ritten": [
         {
-          "naam": "Rit G 1",
+          "naam": "Rit 2",
           "soort": "tram",
           "dagen": "ma-za",
           "stops": [
             {
-              "station": "Krooswijk",
-              "vertrek": "05.32"
+              "station": "Numansdorp-Haven",
+              "vertrek": "06.40"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "05.42"
+              "station": "Numansdorp",
+              "vertrek": "06.45"
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "05.50"
+              "station": "Middelsluis",
+              "vertrek": "06.49"
             },
             {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "05.58"
+              "station": "Klaaswaal",
+              "vertrek": "06.55"
             },
             {
-              "station": "Piershil",
-              "vertrek": "06.04"
+              "station": "Blauwesteenweg",
+              "vertrek": "07.02",
+              "opVerzoek": true,
+              "geschat": true
             },
-            {
-              "station": "Goudswaard",
-              "aankomst": "06.10"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 3",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
             {
               "station": "Krooswijk",
+              "aankomst": "07.09",
               "vertrek": "07.12"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "07.21"
+              "station": "Westdijk",
+              "vertrek": "07.15",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "07.28"
+              "station": "Reedijk",
+              "vertrek": "07.18",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Nieuw-Beijerl.",
+              "station": "Blaakschedijk",
+              "aankomst": "07.23",
+              "vertrek": "07.24"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "07.28",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "07.32",
+              "vertrek": "07.33"
+            },
+            {
+              "station": "Barendrecht",
               "vertrek": "07.36"
             },
             {
-              "station": "Piershil",
-              "vertrek": "07.41"
+              "station": "Achterweg",
+              "vertrek": "07.39",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Goudswaard",
-              "aankomst": "07.46"
+              "station": "Dordtsche Straatweg",
+              "vertrek": "07.43"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "07.47"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "07.55"
             }
           ]
         },
         {
-          "naam": "Rit OB 201",
+          "naam": "Rit 102",
           "soort": "tram",
           "dagen": "ma-za",
           "stops": [
             {
-              "station": "Krooswijk",
-              "vertrek": "07.38"
+              "station": "Numansdorp-Haven",
+              "vertrek": "08.08"
             },
             {
-              "station": "Oud-Beijerl.",
-              "aankomst": "07.47"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 1A",
-          "soort": "tram",
-          "dagen": "zo",
-          "stops": [
-            {
-              "station": "Krooswijk",
-              "vertrek": "08.30"
+              "station": "Numansdorp",
+              "vertrek": "08.13"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "08.39"
+              "station": "Klaaswaal",
+              "vertrek": "08.23"
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "08.46"
+              "station": "Blauwesteenweg",
+              "vertrek": "08.31",
+              "opVerzoek": true,
+              "geschat": true
             },
-            {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "08.54"
-            },
-            {
-              "station": "Piershil",
-              "vertrek": "08.59"
-            },
-            {
-              "station": "Goudswaard",
-              "aankomst": "09.05"
-            }
-          ]
-        },
-        {
-          "naam": "Rit OB 101",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
             {
               "station": "Krooswijk",
-              "vertrek": "08.39"
+              "aankomst": "08.38",
+              "vertrek": "08.40"
             },
             {
-              "station": "Oud-Beijerl.",
-              "aankomst": "08.48"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 101",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
-            {
-              "station": "Krooswijk",
-              "vertrek": "09.04"
+              "station": "Westdijk",
+              "vertrek": "08.45",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Oud-Beijerl.",
+              "station": "Blaakschedijk",
+              "aankomst": "08.51",
+              "vertrek": "08.52"
+            },
+            {
+              "station": "Middeldijk",
+              "vertrek": "09.00"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "09.07",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
               "vertrek": "09.13"
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "09.20"
-            },
-            {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "09.28"
-            },
-            {
-              "station": "Piershil",
-              "vertrek": "09.33"
-            },
-            {
-              "station": "Goudswaard",
-              "aankomst": "09.39"
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "09.21"
             }
           ]
         },
         {
-          "naam": "Rit G 5 A",
+          "naam": "Rit 102 A",
           "soort": "tram",
           "dagen": "zo",
           "stops": [
             {
+              "station": "Numansdorp-Haven",
+              "vertrek": "09.25"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "09.30"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "09.34"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "09.41"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "09.49"
+            },
+            {
               "station": "Krooswijk",
-              "vertrek": "10.26"
+              "aankomst": "09.56",
+              "vertrek": "10.00"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "10.35"
+              "station": "Westdijk",
+              "vertrek": "10.02",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Zinkweg",
+              "station": "Reedijk",
+              "vertrek": "10.05"
+            },
+            {
+              "station": "Blaakschedijk",
+              "aankomst": "10.10",
+              "vertrek": "10.11"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "10.15",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "10.19",
+              "vertrek": "10.20"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "10.24"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "10.28",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "10.32"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "10.36"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "10.44"
+            }
+          ]
+        },
+        {
+          "naam": "Rit 202 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Numansdorp-Haven",
+              "vertrek": "10.33"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "10.38"
+            },
+            {
+              "station": "Middelsluis",
               "vertrek": "10.42"
             },
             {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "10.50"
+              "station": "Klaaswaal",
+              "vertrek": "10.48"
             },
             {
-              "station": "Piershil",
-              "vertrek": "10.55"
+              "station": "Blauwesteenweg",
+              "vertrek": "10.56",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Goudswaard",
-              "aankomst": "11.01"
+              "station": "Krooswijk",
+              "aankomst": "11.03",
+              "vertrek": "11.04"
+            },
+            {
+              "station": "Westdijk",
+              "vertrek": "11.07",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Reedijk",
+              "vertrek": "11.10",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Blaakschedijk",
+              "vertrek": "11.14"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "11.18",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "11.22",
+              "vertrek": "11.23"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "11.27"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "11.31",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "11.35",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "11.38"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "11.45"
             }
           ]
         },
         {
-          "naam": "Rit OB 5",
+          "naam": "Rit 6",
           "soort": "tram",
           "dagen": "ma-za",
           "stops": [
             {
-              "station": "Krooswijk",
-              "vertrek": "10.49"
+              "station": "Numansdorp-Haven",
+              "vertrek": "12.40"
             },
             {
-              "station": "Oud-Beijerl.",
-              "aankomst": "10.58"
+              "station": "Numansdorp",
+              "vertrek": "12.45"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "12.49"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "12.55"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "13.03"
+            },
+            {
+              "station": "Krooswijk",
+              "aankomst": "13.10",
+              "vertrek": "13.15"
+            },
+            {
+              "station": "Westdijk",
+              "vertrek": "13.18",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Reedijk",
+              "vertrek": "13.21"
+            },
+            {
+              "station": "Blaakschedijk",
+              "aankomst": "13.29",
+              "vertrek": "13.31"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "13.36",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "13.41",
+              "vertrek": "13.43"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "13.47"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "13.51",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "13.55"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "14.00"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "14.08"
             }
           ]
         },
         {
-          "naam": "Rit G 5",
+          "naam": "Rit 106",
           "soort": "tram",
           "dagen": "ma-za",
           "stops": [
             {
+              "station": "Numansdorp-Haven",
+              "vertrek": "16.00"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "16.05"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "16.09",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "16.16"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "16.24",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
               "station": "Krooswijk",
-              "vertrek": "11.16"
+              "aankomst": "16.31",
+              "vertrek": "16.35"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "11.24"
+              "station": "Westdijk",
+              "vertrek": "16.40",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "11.31"
+              "station": "Blaakschedijk",
+              "aankomst": "16.46",
+              "vertrek": "16.47"
             },
             {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "11.39"
+              "station": "Achterzeedijk",
+              "vertrek": "16.51",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Piershil",
-              "vertrek": "11.45"
+              "station": "Middeldijk",
+              "aankomst": "16.55",
+              "vertrek": "16.56"
             },
             {
-              "station": "Goudswaard",
-              "aankomst": "11.52"
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "17.12"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "17.21"
             }
           ]
         },
         {
-          "naam": "Rit OB 7",
+          "naam": "Rit 206 A",
           "soort": "tram",
           "dagen": "zo",
           "stops": [
             {
-              "station": "Krooswijk",
-              "vertrek": "13.42"
+              "station": "Numansdorp-Haven",
+              "vertrek": "17.43"
             },
             {
-              "station": "Oud-Beijerl.",
-              "aankomst": "13.51"
+              "station": "Numansdorp",
+              "vertrek": "17.47"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "17.51"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "17.57"
+            },
+            {
+              "station": "Greupmolen",
+              "vertrek": "18.01",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "18.05",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Krooswijk",
+              "aankomst": "18.11",
+              "vertrek": "18.12"
+            },
+            {
+              "station": "Westdijk",
+              "vertrek": "18.15",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Reedijk",
+              "vertrek": "18.19",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Blaakschedijk",
+              "aankomst": "18.22",
+              "vertrek": "18.23"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "18.27",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "18.31",
+              "vertrek": "18.32"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "18.35"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "18.39",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "18.43",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "18.47"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "18.55"
             }
           ]
         },
         {
-          "naam": "Rit G 7",
+          "naam": "Rit 8 A",
           "soort": "tram",
           "dagen": "zo",
           "stops": [
             {
-              "station": "Krooswijk",
-              "vertrek": "14.15"
+              "station": "Numansdorp-Haven",
+              "vertrek": "18.35"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "14.24"
+              "station": "Numansdorp",
+              "vertrek": "18.40"
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "14.31"
-            },
-            {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "14.39"
-            },
-            {
-              "station": "Piershil",
-              "vertrek": "14.44"
-            },
-            {
-              "station": "Goudswaard",
-              "aankomst": "14.50"
-            }
-          ]
-        },
-        {
-          "naam": "Rit OB 205",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
-            {
-              "station": "Krooswijk",
-              "vertrek": "16.33"
-            },
-            {
-              "station": "Oud-Beijerl.",
-              "aankomst": "16.42"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 205",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
-            {
-              "station": "Krooswijk",
-              "vertrek": "16.59"
-            },
-            {
-              "station": "Oud-Beijerl.",
-              "vertrek": "17.08"
-            },
-            {
-              "station": "Zinkweg",
-              "vertrek": "17.15"
-            },
-            {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "17.23"
-            },
-            {
-              "station": "Piershil",
-              "vertrek": "17.28"
-            },
-            {
-              "station": "Goudswaard",
-              "aankomst": "17.34"
-            }
-          ]
-        },
-        {
-          "naam": "Rit OB 105",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
-            {
-              "station": "Krooswijk",
-              "vertrek": "18.21"
-            },
-            {
-              "station": "Oud-Beijerl.",
-              "aankomst": "18.30"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 105",
-          "soort": "tram",
-          "dagen": "ma-za",
-          "stops": [
-            {
-              "station": "Krooswijk",
+              "station": "Middelsluis",
               "vertrek": "18.44"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "18.53"
+              "station": "Klaaswaal",
+              "vertrek": "18.51"
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "19.01"
+              "station": "Blauwesteenweg",
+              "vertrek": "18.59"
             },
-            {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "19.10"
-            },
-            {
-              "station": "Piershil",
-              "vertrek": "19.16"
-            },
-            {
-              "station": "Goudswaard",
-              "aankomst": "19.24"
-            }
-          ]
-        },
-        {
-          "naam": "Rit G 11 A",
-          "soort": "tram",
-          "dagen": "zo",
-          "stops": [
             {
               "station": "Krooswijk",
-              "vertrek": "19.40"
+              "aankomst": "19.06",
+              "vertrek": "19.09"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "19.50"
+              "station": "Westdijk",
+              "vertrek": "19.12",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "19.57"
+              "station": "Reedijk",
+              "vertrek": "19.15"
             },
             {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "20.05"
+              "station": "Blaakschedijk",
+              "aankomst": "19.20",
+              "vertrek": "19.21"
             },
             {
-              "station": "Piershil",
-              "vertrek": "20.10"
+              "station": "Achterzeedijk",
+              "vertrek": "19.25",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Goudswaard",
-              "aankomst": "20.18"
+              "station": "Middeldijk",
+              "aankomst": "19.30",
+              "vertrek": "19.31"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "19.35"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "19.39",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "19.43"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "19.47"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "19.55"
             }
           ]
         },
         {
-          "naam": "Rit G 13",
+          "naam": "Rit 8",
           "soort": "tram",
           "dagen": "ma-za",
           "stops": [
             {
+              "station": "Numansdorp-Haven",
+              "vertrek": "18.40"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "18.46"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "18.50"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "18.59"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "19.07",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
               "station": "Krooswijk",
-              "vertrek": "21.41"
+              "aankomst": "19.14",
+              "vertrek": "19.19"
             },
             {
-              "station": "Oud-Beijerl.",
-              "vertrek": "21.50"
+              "station": "Westdijk",
+              "vertrek": "19.22",
+              "opVerzoek": true,
+              "geschat": true
             },
             {
-              "station": "Zinkweg",
-              "vertrek": "21.57"
+              "station": "Reedijk",
+              "vertrek": "19.25"
             },
             {
-              "station": "Nieuw-Beijerl.",
-              "vertrek": "22.05"
+              "station": "Blaakschedijk",
+              "aankomst": "19.30",
+              "vertrek": "19.31"
             },
             {
-              "station": "Piershil",
-              "vertrek": "22.10"
+              "station": "Middeldijk",
+              "aankomst": "19.40",
+              "vertrek": "19.41"
             },
             {
-              "station": "Goudswaard",
-              "aankomst": "22.18"
+              "station": "Barendrecht",
+              "vertrek": "19.45"
+            },
+            {
+              "station": "Achterweg",
+              "vertrek": "19.49",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "19.53",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "19.57"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "20.05"
+            }
+          ]
+        },
+        {
+          "naam": "Rit 12",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Numansdorp-Haven",
+              "vertrek": "20.25"
+            },
+            {
+              "station": "Numansdorp",
+              "vertrek": "20.30"
+            },
+            {
+              "station": "Middelsluis",
+              "vertrek": "20.35"
+            },
+            {
+              "station": "Klaaswaal",
+              "vertrek": "20.42"
+            },
+            {
+              "station": "Blauwesteenweg",
+              "vertrek": "20.51"
+            },
+            {
+              "station": "Krooswijk",
+              "aankomst": "20.58",
+              "vertrek": "21.03"
+            },
+            {
+              "station": "Westdijk",
+              "vertrek": "21.06",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Reedijk",
+              "vertrek": "21.09"
+            },
+            {
+              "station": "Blaakschedijk",
+              "aankomst": "21.15",
+              "vertrek": "21.16"
+            },
+            {
+              "station": "Achterzeedijk",
+              "vertrek": "21.20",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "21.25",
+              "vertrek": "21.26"
+            },
+            {
+              "station": "Barendrecht",
+              "vertrek": "21.30"
+            },
+            {
+              "station": "Dordtsche Straatweg",
+              "vertrek": "21.38"
+            },
+            {
+              "station": "Hillesluis (Beijerlandschelaan)",
+              "vertrek": "21.42"
+            },
+            {
+              "station": "Rotterdam (Rosestraat)",
+              "aankomst": "21.50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Tabel 2: Middeldijk – Zwijndrecht (RTM)",
+      "ritten": [
+        {
+          "naam": "Rit Z 201",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "07.33"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "07.38"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "07.40",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "07.42",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "07.44"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "07.48"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "07.51",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "07.54",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "07.57",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "08.00",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "08.03"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 101",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "09.01"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "09.06"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "09.08",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "09.10",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "09.12"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "09.16"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "09.19",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "09.22",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "09.25",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "09.28",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "09.31"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 5 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "10.20"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "10.25"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "10.27",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "10.29",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "10.31"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "10.35"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "10.38",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "10.41",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "10.44",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "10.47",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "10.50"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 5 (vanaf 1 december)",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "11.23"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "11.28"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "11.30",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "11.32",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "11.34"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "11.38"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "11.41",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "11.44",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "11.47",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "11.50",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "11.53"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 5 (tot en met 30 november)",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "11.23"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "11.28"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "11.30",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "11.32",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "11.35"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "11.41"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "11.45",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "11.49",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "11.53",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "11.56",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "12.00"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 7",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "13.45"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "13.50"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "13.52",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "13.54",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "13.56"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "14.00"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "14.03",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "14.06",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "14.09",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "14.12",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "14.15"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 205",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "16.56"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "17.01"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "17.03",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "17.05",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "17.07"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "17.11"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "17.14",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "17.17",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "17.20",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "17.23",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "17.26"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 105",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "18.32"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "18.37"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "18.39",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "18.41",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "18.43"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "18.47"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "18.50",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "18.53",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "18.56",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "18.59",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "19.02"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 11 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Middeldijk",
+              "vertrek": "19.31"
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "19.36"
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "19.38",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "19.40",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "19.42"
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "19.46"
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "19.50",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "19.53",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "19.56",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "19.59",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Zwijndrecht",
+              "aankomst": "20.01"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 2",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "06.45"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "06.48",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "06.51",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "06.54",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "06.57",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "07.00"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "07.04"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "07.06",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "07.08",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "07.10"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "07.15"
+            }
+          ]
+        },
+        {
+          "naam": "Rit 102",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "08.11"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "08.14",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "08.17",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "08.20",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "08.23",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "08.26"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "08.30"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "08.32",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "08.34",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "08.36"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "08.41"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 202",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "09.34"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "09.37",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "09.40",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "09.43",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "09.46",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "09.49"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "09.53"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "09.55",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "09.57",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "09.59"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "10.04"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 102 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "09.37"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "09.40",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "09.43",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "09.46",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "09.49",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "09.52"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "09.56"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "09.58",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "10.00",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "10.02"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "10.07"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 6",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "13.10"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "13.13",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "13.16",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "13.19",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "13.22",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "13.25"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "13.29"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "13.31",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "13.33",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "13.35"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "13.40"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 106 (tot en met 30 november)",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "16.00"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "16.04",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "16.07",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "16.11",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "16.14",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "16.18"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "16.24"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "16.28",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "16.32",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "16.36"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "16.41"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 106 (vanaf 1 december)",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "16.11"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "16.14",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "16.17",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "16.20",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "16.23",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "16.26"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "16.30"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "16.32",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "16.34",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "16.36"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "16.41"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 206",
+          "soort": "tram",
+          "dagen": "ma-za",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "17.41"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "17.44",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "17.47",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "17.50",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "17.53",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "17.56"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "18.00"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "18.02",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "18.04",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "18.06"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "18.11"
+            }
+          ]
+        },
+        {
+          "naam": "Rit Z 8 A",
+          "soort": "tram",
+          "dagen": "zo",
+          "stops": [
+            {
+              "station": "Zwijndrecht",
+              "vertrek": "18.48"
+            },
+            {
+              "station": "Nieuwe Huizen",
+              "vertrek": "18.51",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Kromme weg",
+              "vertrek": "18.54",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ambachtsche Steeg",
+              "vertrek": "18.57",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Tolhuis",
+              "vertrek": "19.00",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Rijsoord",
+              "vertrek": "19.03"
+            },
+            {
+              "station": "Lagedijk",
+              "vertrek": "19.07"
+            },
+            {
+              "station": "'t Zwaantje",
+              "vertrek": "19.09",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Wevershoek",
+              "vertrek": "19.11",
+              "opVerzoek": true,
+              "geschat": true
+            },
+            {
+              "station": "Ziedewijdschedijk",
+              "vertrek": "19.13"
+            },
+            {
+              "station": "Middeldijk",
+              "aankomst": "19.18"
             }
           ]
         }
